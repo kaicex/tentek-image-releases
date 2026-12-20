@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.kaicex/tentek-image",
+  "title": "Tentek Image Generator",
+  "description": "Generate images via ChatGPT or Gemini. Requires the Tentek Image browser extension and sign-in.",
+  "version": "1.3.0",
+  "websiteUrl": "https://tentek.pro/claude-image",
+  "repository": {
+    "url": "https://github.com/kaicex/tentek-image-releases",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/kaicex/tentek-image-releases/releases/download/v1.3.0/tentek-image.mcpb",
+      "fileSha256": "82b288761a8f6e276ad825445c3e6c205912a100ef51d84f42f95f343bdf89c4",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
