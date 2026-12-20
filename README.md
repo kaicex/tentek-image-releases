@@ -26,6 +26,18 @@
 
 ---
 
+## Skills for Claude Code & Codex
+
+[Подключите расширение и MCP / Set up the extension and MCP](https://tentek.pro/claude-image?utm_source=github&utm_medium=skills&utm_campaign=tentek-image-releases).
+Скопируйте папку выбранного навыка целиком в `.claude/skills/` (Claude Code) или `.agents/skills/` (Codex) в корне проекта. Откройте новую сессию в проекте. Навык задаёт порядок действий, данные и инструменты предоставляет MCP.
+
+Copy the selected folder into [Claude Code](https://code.claude.com/docs/en/skills) (`.claude/skills/`) or [Codex](https://developers.openai.com/codex/skills/) (`.agents/skills/`) in your project. Start a new session with the MCP connected.
+
+- [Набор иконок](skills/image-icon-set/SKILL.md) · `/image-icon-set` / `$image-icon-set` — Нарисуй четыре иконки для доставки цветов — букет, курьер, календарь и подарок.
+- [Обложка статьи](skills/image-cover/SKILL.md) · `/image-cover` / `$image-cover` — Нарисуй обложку статьи о спросе на цветы. Букет справа, слева место под заголовок.
+- [Рекламные креативы](skills/image-ad-variants/SKILL.md) · `/image-ad-variants` / `$image-ad-variants` — Подготовь два варианта баннера для цветочного магазина. Поменяй только фон.
+<!-- skills-end -->
+
 ## Try it with an icon set
 
 > Draw a parcel, a truck, a pin, a clock, a receipt and a checkmark. Use one consistent line weight. Arrange them in a 3 × 2 grid on a transparent background and split the result into six PNGs.
