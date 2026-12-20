@@ -1,17 +1,18 @@
 <p align="center">
-  <a href="https://tentek.pro/claude-image"><img src="assets/marquee.png" alt="Image Generator for Claude — Claude draws images in your ChatGPT" width="100%"></a>
+  <a href="https://tentek.pro/claude-image?utm_source=github&utm_medium=referral&utm_campaign=tentek-image-releases"><img src="assets/marquee.png" alt="Image Generator for Claude — Claude draws images in your ChatGPT" width="100%"></a>
 </p>
 
 <h1 align="center">Image Generator for Claude</h1>
 
 <p align="center">
-  <b>An MCP server that gives Claude image generation — through your own ChatGPT.</b><br>
+  <b>Generate images in Claude through your ChatGPT or Gemini account.</b><br>
   Icons on transparent backgrounds, hero images, illustrations and Figma assets, straight into your Claude workflow. No API key.
 </p>
 
 <p align="center">
-  <a href="https://tentek.pro/claude-image"><b>Website</b></a> ·
-  <a href="https://chromewebstore.google.com/detail/kliiimeefakginenomhjjcplbnamejel"><b>Add to Chrome</b></a> ·
+  <a href="https://tentek.pro/claude-image?utm_source=github&utm_medium=referral&utm_campaign=tentek-image-releases"><b>Website</b></a> ·
+  <a href="https://youtu.be/3xObKMM_1b4"><b>Watch demo</b></a> ·
+  <a href="https://chromewebstore.google.com/detail/kliiimeefakginenomhjjcplbnamejel?utm_source=github&utm_medium=referral&utm_campaign=tentek-image-releases"><b>Add to Chrome</b></a> ·
   <a href="https://github.com/kaicex/tentek-image-releases/releases/latest/download/tentek-image.mcpb"><b>Download for Claude Desktop</b></a> ·
   <a href="https://www.npmjs.com/package/tentek-image">npm</a> ·
   <a href="https://t.me/kaicex">Support</a>
@@ -25,15 +26,11 @@
 
 ---
 
-## Why
+## Try it with an icon set
 
-Claude is great at building interfaces — components, Figma layouts, landing pages. But it can't generate images.
-So every icon or hero background means: open ChatGPT, write the prompt, download, remove the background somewhere else,
-drag the file back. Five windows for one icon.
+> Draw a parcel, a truck, a pin, a clock, a receipt and a checkmark. Use one consistent line weight. Arrange them in a 3 × 2 grid on a transparent background and split the result into six PNGs.
 
-With Image Generator you just ask Claude: **“Draw 6 matching icons for the Delivery section on a transparent background.”**
-Claude sends the prompt to your own ChatGPT, waits for the image, removes the background, splits the set into separate
-PNGs — and keeps working with them.
+Ask for a change in the same conversation. For example, “Keep the shapes and make the strokes navy.”
 
 <p align="center">
   <img src="assets/slide-1.png" alt="Ask Claude — get the image" width="49%">
@@ -55,7 +52,7 @@ PNGs — and keeps working with them.
   <img src="assets/slide-2.png" alt="No API key — runs on your ChatGPT" width="49%">
 </p>
 
-## How it works
+## How the ChatGPT connection works
 
 ```
 Claude
@@ -72,7 +69,7 @@ your ChatGPT account → PNG back to Claude
 
 - **The server** runs locally and gives Claude the tools `generate_image`, `generate_batch`, `list_chats`, `status`.
 - **The extension** (Chrome and Chromium browsers) opens ChatGPT in a background tab, types the prompt, waits for the image and closes the tab.
-- **Your data stays yours**: prompts and images go only to your ChatGPT and your computer.
+- **Optional Gemini support** — select **Connect Gemini** in the extension and sign in to Gemini. Short Veo clips require access through your Gemini account.
 
 ## Install
 
@@ -88,7 +85,7 @@ your ChatGPT account → PNG back to Claude
 
   and restart Claude Code.
 
-**2. Install the [“Image Generator for Claude” browser extension](https://chromewebstore.google.com/detail/kliiimeefakginenomhjjcplbnamejel)** from the Chrome Web Store and sign in to [chatgpt.com](https://chatgpt.com) in the same browser.
+**2. Install the [“Image Generator for Claude” browser extension](https://chromewebstore.google.com/detail/kliiimeefakginenomhjjcplbnamejel?utm_source=github&utm_medium=referral&utm_campaign=tentek-image-releases)** from the Chrome Web Store and sign in to [chatgpt.com](https://chatgpt.com) in the same browser.
 When the extension icon shows a green **ON**, you're connected.
 
 **3. Ask Claude** — for example:
@@ -98,20 +95,11 @@ When the extension icon shows a green **ON**, you're connected.
 
 Images are saved to `Pictures/Claude Images` (configurable).
 
-## Pricing
+Tentek includes standard generation and refinement plus five daily actions for transparent backgrounds, splitting or references. Batch generation requires PRO. Your provider’s own limits still apply.
 
-<p align="center">
-  <img src="assets/slide-5.png" alt="Unlimited generation for free" width="70%">
-</p>
+## По-русски
 
-| | Free | PRO |
-|---|---|---|
-| Image generation and refinement | unlimited | unlimited |
-| Transparent backgrounds, splitting, references | 5 a day | unlimited |
-| Batch generation | — | ✓ |
-| Price | $0 | $5 / month · $12 / 3 months · $36 / year |
-
-Generations themselves run on your ChatGPT subscription — there is no per-image cost.
+**Генерация изображений в Claude через ChatGPT или Gemini.** Установите расширение и подключите MCP-сервер к Claude Desktop или Claude Code по инструкции выше. Попробуйте запрос «Нарисуй шесть иконок для доставки в одном стиле и сохрани каждую отдельным PNG». Для Gemini включите **Connect Gemini**. [Смотреть демонстрацию](https://youtu.be/UimZmMo6w5w).
 
 ## FAQ
 
@@ -125,13 +113,13 @@ No. It needs Claude Desktop or Claude Code — only they can connect a local MCP
 Any plan that can generate images in chatgpt.com.
 
 **Where do my prompts and images go?**
-Only to your own ChatGPT and your computer. Nothing is sent to our servers.
+The extension sends generation requests to the service you select, ChatGPT or Gemini, and returns the files to your computer.
 
 **Why does a ChatGPT tab appear for a minute?**
 The extension opens it in the background for the generation and closes it afterwards.
 
 **Is it against OpenAI's terms?**
-OpenAI's terms restrict automating the ChatGPT website. The extension works at a normal human pace, but the risk stays with you — don't generate hundreds of images in a row.
+OpenAI's terms restrict automating the ChatGPT website. Review the provider’s terms before connecting your account.
 
 **Does it work with other MCP clients?**
 It's a standard MCP server, so any MCP client that can run a local stdio server should work. Tested with Claude Desktop and Claude Code.
@@ -145,7 +133,8 @@ This repository holds the ready-to-install builds (`.mcpb` for Claude Desktop). 
 ---
 
 <sub>Image Generator for Claude is an independent project by Tentek. It is not affiliated with Anthropic or OpenAI and is not
-their official product. Claude and ChatGPT are trademarks of their respective owners. Images are generated only in your own
-ChatGPT account and only on your command.</sub>
+their official product. Claude and ChatGPT are trademarks of their respective owners. Images are generated through your connected ChatGPT or Gemini account.</sub>
 
-<!-- Keywords: Claude image generation, Claude MCP image generator, generate images in Claude, Claude Desktop image MCP, Claude Code images, ChatGPT image generation MCP, transparent PNG icons AI, Figma AI icons, gpt-image without API key -->
+---
+
+[**Tentek**](https://github.com/kaicex/tentek-tools)  ·  [Tentek Poster](https://github.com/kaicex/tentek-poster-releases)  ·  [Tentek Full Shot](https://github.com/kaicex/full-page-screenshot-chrome)
